@@ -36,9 +36,8 @@
 ```
 # vi /usr/syno/etc/packages/DownloadStation/download/settings.json
 ```
-```
-注：如果你的 `settings.json` 和上面不同，请自行查找 `find / -name settings.json`；
-```
+- 注：如果你的 `settings.json` 和上面不同，请自行查找 `find / -name settings.json`；
+
 8. 打开 `settings.json` 文件，可修改以下两个参数
 	- `"rpc-whitelist"`，默认值为 `"127.0.0.1"`，可改为如：`"127.0.0.1,192.168.1.*"`，表示 `192.168.1.*` 段的IP可以访问；
 	- `"rpc-whitelist-enabled"`，默认值为 `true`，表示启用 `RPC` 白名单，即使用上面的IP；如果该值被设置为 `false` 则表示所有IP都可以访问；
