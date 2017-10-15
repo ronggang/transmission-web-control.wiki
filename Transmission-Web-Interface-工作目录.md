@@ -23,7 +23,7 @@ export TRANSMISSION_WEB_HOME=/volume1/tr-web-client
 ```
 export TRANSMISSION_WEB_HOME=/volume1/tr-web-client
 ```
-3. 按 `esc` 键，然后输入 `:qw` 保存并退出编辑器
+3. 按 `esc` 键，然后输入 `:wq` 保存并退出编辑器
 4. 要使设置马上生效，需要再执行以下命令：
 ```
 # source /etc/profile
