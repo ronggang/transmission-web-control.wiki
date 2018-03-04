@@ -23,7 +23,12 @@
 	sudo bash install-tr-control.sh	
 	```
 	* 等待安装完成，如果网络给力，应该几秒钟即可；
-	* 安装完成后，用浏览器访问 Transmission Web （如：http://192.168.1.1:9091/ ）即可看到新的界面。
+	* 安装完成后，用浏览器访问 Transmission Web Interface（如：http://192.168.1.1:9091/ ）即可看到新的界面。
+	* 如果在知道自己的 Transmission Web 所在目录，也可以在安装脚本后面直接加路径，以避免搜索，如：
+	```
+	sudo bash install-tr-control.sh /usr/local/transmission/share/transmission
+	```
+	* 注意，路径最后 **`不要`** 加 `web` ；
 
 ### 如何更新
 * 以下几种情况，需要更新 Transmission Web Control：
@@ -35,25 +40,4 @@
 	```
 	sudo bash install-tr-control.sh	
 	```
-	* 如果没有下载或安装脚本，或脚本有更新时，请参考安装方式。
-
-## Windows
- - 可通过以下地址获取最新版的程序：
-~~~
-  https://github.com/ronggang/transmission-web-control/raw/master/release/src.tar.gz
-~~~
- - 或下载安装脚本，此脚本只需要下载一次，以后更新只需要执行即可:
-~~~
-
-~~~
- - 如果需要http而不是https，请使用以下命令:
-~~~
-  
-  sudo bash install-tr-control.sh
-~~~
- - 如果需要安装到群晖 `Download Station`，请下载下列安装脚本并运行：
-~~~
-  wget https://github.com/ronggang/transmission-web-control/raw/master/release/ds-control-easy-install.sh
-  sudo bash ds-control-easy-install-en-http.sh
-~~~
- - 群晖 `Download Station` 安装注意事项，请参考这个 [Wiki](https://github.com/ronggang/transmission-web-control/wiki/%E5%85%B3%E4%BA%8E-Synology-Download-Station) 。
+	* 如果没有下载过安装脚本，或脚本有更新时，请参考安装方式。
