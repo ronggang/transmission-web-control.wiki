@@ -1,8 +1,7 @@
-# 安装与更新
-## Linux
+# Linux 下的安装与更新
 `Transmission` 在 `Linux` 下使用比较多，在安装 Transmission Web Control 之前，你可能需要一些 Linux 基本操作。
 
-### 如何安装（SSH方式）
+## 如何安装（SSH方式）
 * 安装之前
 	* 请确认系统已安装 Transmission；
 	* 请确认你是否有 root 用户权限；
@@ -30,7 +29,7 @@
 	```
 	* 注意，路径最后 **`不要`** 加 `web` ；
 
-### 如何更新
+## 如何更新
 * 以下几种情况，需要更新 Transmission Web Control：
 	* Transmission 重新安装或升级之后；
 	* Transmission Web Control 版本更新时；
