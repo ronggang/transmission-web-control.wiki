@@ -1,5 +1,5 @@
 ## 关于 Synology Download Station
-之前看到人朋友将 `Tr Web Control`（下称`控制器`） 安装到 `Synology Download Station`（下称 `DS` ）服务中，自己今天也尝试了一下，虽然安装成功了，但有几个问题需要注意一下：
+之前看到人朋友将 `Tr Web Control`（下称`控制器`） 安装到 `Synology Download Station`（下称 `DS` ）服务中，自己今天也尝试了一下，虽然安装成功了，但有几个问题需要注意一下：
 
 1. `DS` 中的 `Transmission` 应该已被修改过，所以直接使用 `控制器` 进行参数设置，可能会影响 `DS` 正常工作；
 2. 只能在 `控制器` 中查看当前正在活动的 `BT` 任务；看不到已暂停的任务；

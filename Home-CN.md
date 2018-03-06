@@ -1,5 +1,5 @@
 ![Transmission Web Control](images/logo.png)
-# 中文
+## 序
 欢迎关注 `Transmission Web Control`（以下简称 `TWC` ），如果你正在打算使用她，请花一点点时间了解一下以下内容。
 
 ## 关于
@@ -25,6 +25,7 @@
 ## 安装与更新
 * [Linux](Linux-Installation-CN)
 * [Windows](Windows-Installation-CN)
+* [在群晖中安装](Installation-For-DSM-CN)
 
 ## 如何使用
 * [如何添加种子](How-to-add-torrent-CN)
