@@ -5,7 +5,7 @@ Transmission Web Interface 可以允许不同的工作目录，在[官方文档�
 假设 `Tr-Web-Control` 的代码已保存至 `/volume1/tr-web-client` ，以下为两种设置方式可使之生效：
 
 ### 方式一
-如果 `transmission-daemon` 是以当前用户运行的，需要执行以下操作
+如果 `transmission-daemon` 是以当前用户运行的，需要执行以下操作
 1. 设置 `TRANSMISSION_WEB_HOME` 值
 ```
 export TRANSMISSION_WEB_HOME=/volume1/tr-web-client
@@ -13,7 +13,7 @@ export TRANSMISSION_WEB_HOME=/volume1/tr-web-client
 2. 重启 `transmission-daemon` 即可；
 
 ### 方式二
-如果 `transmission-daemon` 不是以当前用户运行的，那么要使 `Transmission` 相关的环境变量生效，需要修改 `/etc/profile` 文件，加入 `TRANSMISSION_WEB_HOME` 内容，具体操作步骤如下：
+如果 `transmission-daemon` 不是以当前用户运行的，那么要使 `Transmission` 相关的环境变量生效，需要修改 `/etc/profile` 文件，加入 `TRANSMISSION_WEB_HOME` 内容，具体操作步骤如下：
 
 1. 使用 `vi` 编辑 `/etc/profile`
 ```

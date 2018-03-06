@@ -1,4 +1,4 @@
-# Linux 下的安装与更新
+# 在 Linux 下安装与更新
 `Transmission` 在 `Linux` 下使用比较多，在安装 Transmission Web Control 之前，你可能需要一些 Linux 基本操作。
 
 ## 如何安装（SSH方式）
@@ -22,7 +22,7 @@
 	sudo bash install-tr-control.sh	
 	```
 	* 等待安装完成，如果网络给力，应该几秒钟即可；
-	* 安装完成后，用浏览器访问 Transmission Web Interface（如：http://192.168.1.1:9091/ ）即可看到新的界面。
+	* 安装完成后，用浏览器访问 Transmission Web Interface（如：http://192.168.1.1:9091/ ）即可看到新的界面；如果无法看到新界面，可能是浏览器缓存了，请强制刷新页面或清空缓存后再重新打开；
 	* 如果在知道自己的 Transmission Web 所在目录，也可以在安装脚本后面直接加路径，以避免搜索，如：
 	```
 	sudo bash install-tr-control.sh /usr/local/transmission/share/transmission
