@@ -1,7 +1,9 @@
 ## 中文
+* [目录](Home-CN)
 * 安装与更新
 	* [Linux](Linux-Installation-CN)
 	* [Windows](Windows-Installation-CN)
+	* [在群晖中安装](Installation-For-DSM-CN)
 
 * 其他
 	* [关于 Synology Download Station](About-Synology-Download-Station)

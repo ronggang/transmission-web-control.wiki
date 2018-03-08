@@ -1,4 +1,4 @@
-## 关于 Synology Download Station
+# 关于 Synology Download Station
 之前看到人朋友将 `Tr Web Control`（下称`控制器`） 安装到 `Synology Download Station`（下称 `DS` ）服务中，自己今天也尝试了一下，虽然安装成功了，但有几个问题需要注意一下：
 
 1. `DS` 中的 `Transmission` 应该已被修改过，所以直接使用 `控制器` 进行参数设置，可能会影响 `DS` 正常工作；
@@ -6,7 +6,7 @@
 3. 重启或更新 `DS` 后，需要重新设置 `RPC` 访问权限！即按照安装方法的 `6-9` 要重新进行一次。
 
 ## 安装方法
-参考了 @hitechbeijing 的[安装脚本](https://github.com/hitechbeijing/downloadstation-web-control)，及网友 @xesxesxes 的[方法](https://tieba.baidu.com/p/4191249667)，现将安装方法整理如下（以下步骤请用 `ssh` 客户端以管理员的身份登录到 `NAS` 后进行操作）：
+参考了 @hitechbeijing 的[安装脚本](https://github.com/hitechbeijing/downloadstation-web-control)，及网友 @xesxesxes 的[方法](https://tieba.baidu.com/p/4191249667)，现将安装方法整理如下（以下步骤请用 `ssh` 客户端以管理员的身份登录到 `NAS` 后进行操作）：
 
 1. 下载最新的代码；
 ```
@@ -32,11 +32,11 @@ cd /volume1
 mv tr-web-client web
 ```
 6. 暂停所有 `DS` 中的任务；
-7. 开启 `DS` 的 `Transmission RPC` 访问权限；即修改 `settings.json` 文件中的 `RPC` 相关参数
+7. 开启 `DS` 的 `Transmission RPC` 访问权限；即修改 `settings.json` 文件中的 `RPC` 相关参数
 ```
 vi /usr/syno/etc/packages/DownloadStation/download/settings.json
 ```
-- 注：如果你的 `settings.json` 和上面不同，请自行查找 `find / -name settings.json`；
+- 注：如果你的 `settings.json` 和上面不同，请自行查找 `find / -name settings.json`；
 
 8. 打开 `settings.json` 文件，可修改以下两个参数
 	- `"rpc-whitelist"`，默认值为 `"127.0.0.1"`，可改为如：`"127.0.0.1,192.168.1.*"`，表示 `192.168.1.*` 段的IP可以访问；

@@ -12,12 +12,12 @@
 
 ## 情况一：在 Windows 中为 Linux 下的 `Transmission` 安装 Transmission Web Control
 * 确认 Linux 服务器已开启 `SSH` 服务；
-* 下载 [WinSCP](https://winscp.net) ，如果不清楚它的作用，请以默认方式安装；
+* 下载并安装 [WinSCP](https://winscp.net) ；如果不清楚它的作用，请以默认方式安装；
 * 运行 `WinSCP` ，新建一个 `SCP` 连接；
 
 	![winscp](images/winscp-connect.png)
 
-* 输入管理员的用户名和密码，点击“登录”；
+* 输入**管理员**（root）的用户名和密码，点击“登录”；
 * 登录成功后，右边显示为 Linux 服务器的内容；
 
 	![winscp](images/winscp-interface.png)
@@ -35,7 +35,7 @@
 * 选中左边所有文件，拖到右边目录，等待完成复制；
 * 完成后用浏览器访问你的 `Transmission` 服务器，如 http://198.168.1.1:9091 ；如果可以看到新界面，表示安装成功；
 * 如果无法看到新界面，请尝试以下方法：
-	* 清除浏览器缓存；
+	* 按 `Ctrl + F5` 强制刷新页面或 [清除浏览器缓存](https://jingyan.baidu.com/article/8065f87fc59f1723312498f1.html)；
 	* 如果提示没有权限，请将 Transmission Web 目录的权限设置为 `755`，确保除管理员外其他用户可执行；
 
 		![winscp](images/winscp-step-3.png)
