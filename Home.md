@@ -11,3 +11,5 @@ Transmission Web Control is a custom web UI. The project began in [Google Code](
 * How to use
 
 * Other
+
+* [Donate](Donate)

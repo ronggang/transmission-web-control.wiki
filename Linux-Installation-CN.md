@@ -13,7 +13,7 @@
 	```
 	wget https://github.com/ronggang/transmission-web-control/raw/master/release/install-tr-control.sh
 	```
-	* 如果指示 `https` 获取失败，请使用以下命令获取安装脚本：
+	* 如果提示 `https` 获取失败，请使用以下命令获取安装脚本：
 	```
 	wget https://github.com/ronggang/transmission-web-control/raw/master/release/install-tr-control.sh --no-check-certificate
 	```
@@ -39,4 +39,4 @@
 	```
 	sudo bash install-tr-control.sh	
 	```
-	* 如果没有下载过安装脚本，或脚本有更新时，请参考安装方式。
+	* 如果没有下载过安装脚本，或脚本有更新时，请参考安装方式重新下载安装脚本执行安装即可。

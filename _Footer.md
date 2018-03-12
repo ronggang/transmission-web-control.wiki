@@ -1,1 +1,1 @@
-[Wiki首页](https://github.com/ronggang/transmission-web-control/wiki) - [Linux下安装](Linux-Installation-CN) - [Windows下安装](Windows-Installation-CN) - [打赏](images/pay.png)
+[Wiki首页](https://github.com/ronggang/transmission-web-control/wiki) - [Linux下安装](Linux-Installation-CN) - [Windows下安装](Windows-Installation-CN) - [打赏](Donate)

@@ -52,4 +52,4 @@
 -------------
 最后，感谢您使用 `Transmission Web Control` ，如果您觉得本项目对您有帮助，也可以打赏一下作者喝杯咖啡，哦不，喝瓶农夫山泉，还有点甜。
 
-<div style='text-align:center;'><a target="_blank" href="images/pay.png" ><img border="0" src="images/shang.png" title="点击打赏"></a></div>
+<div style='text-align:center;'><a target="_blank" href="Donate" ><img border="0" src="images/shang.png" title="点击打赏"></a></div>
