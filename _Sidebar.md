@@ -12,7 +12,7 @@
 
 ## English
 * How to install & update
-	* [Liunx](Linux-Installation)
+	* [Linux](Linux-Installation)
 	* [Windows](Windows-Installation)
 	
 * How to use
