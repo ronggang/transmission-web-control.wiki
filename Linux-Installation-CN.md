@@ -17,9 +17,13 @@
 	```
 	wget https://github.com/ronggang/transmission-web-control/raw/master/release/install-tr-control.sh --no-check-certificate
 	```
-	* 执行安装脚本：
+	* 如果提示文件已存在，可以通过 `rm install-tr-control.sh` 进行删除后再执行下载；或者在 `wget` 后面添加 `-N` 参数，如：
 	```
-	sudo bash install-tr-control.sh	
+	wget -N https://github.com/ronggang/transmission-web-control/raw/master/release/install-tr-control.sh --no-check-certificate
+	```
+	* 执行安装脚本：（如果已经是 `root` 用户，可以省略 `sudo` ）
+	```
+	sudo bash install-tr-control.sh
 	```
 	* 等待安装完成，如果网络给力，应该几秒钟即可；
 	* 安装完成后，用浏览器访问 Transmission Web Interface（如：http://192.168.1.1:9091/ ）即可看到新的界面；如果无法看到新界面，可能是浏览器缓存了，请按 `Ctrl + F5` 强制刷新页面或 [清空缓存](https://jingyan.baidu.com/article/8065f87fc59f1723312498f1.html) 后再重新打开；
