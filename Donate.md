@@ -2,7 +2,7 @@
 
 * 支付宝和微信
 
-	![](images/pay.png)
+	![支付宝和微信](images/pay.png)
 
 * Paypal
 	
