@@ -29,8 +29,14 @@ wget -N https://github.com/ronggang/transmission-web-control/raw/master/release/
 bash install-tr-control-cn.sh
 ```
 * 如果命令成功执行，将出现以下界面：
-![install-tr-control-cn](images/install-tr-control-cn.png)
+
+	![install-tr-control-cn](images/install-tr-control-cn.png)
+
 * 按照提示，输入相应的数字，按回车即可；
+* 如果无法正常显示中文，请尝试设置SSH客户端编码为 `UTF-8` ，如依然不能显示中文，请下载并使用英文安装脚本 `install-tr-control.sh`
+```
+wget https://github.com/ronggang/transmission-web-control/raw/master/release/install-tr-control.sh --no-check-certificate
+```
 * 安装完成后，用浏览器访问 Transmission Web Interface（如：http://192.168.1.1:9091/ ）即可看到新的界面；如果无法看到新界面，可能是浏览器缓存了，请按 `Ctrl + F5` 强制刷新页面或 [清空缓存](https://jingyan.baidu.com/article/8065f87fc59f1723312498f1.html) 后再重新打开；
 * 如果在知道自己的 Transmission Web 所在目录，也可以在安装脚本后面直接加路径，以避免搜索，如：
 ```
