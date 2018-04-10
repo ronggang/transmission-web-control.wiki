@@ -3,7 +3,7 @@
 
 ## 第一步 创建“共享文件夹”
 * 打开 DSM 的 `“控制面板”`，新建一个共享文件夹，如 `mountDrive`；
-* 在 `mountDrive` 文件夹下新建一个 `Transmission` 子文件夹，用于链接真实的 `Transmission`；
+* 在 `mountDrive` 文件夹下新建一个 `transmission` 子文件夹，用于链接真实的 `transmission`；
 
 ## 第二步 创建“任务计划”
 * 依次打开 DSM 的 `“控制面板”` -> `“任务计划”`；
@@ -25,7 +25,7 @@ mount -B /volume1/@appstore/transmission/ /volume1/mountDrive/transmission
 * 选中该任务，点击 “运行”，系统将创建一个“软链接”；
 
 ## 第三步 在 File Station 中管理 Tr Web Contorl 内容
-* 打开 `File Station`，找到 `mountDrive -> Transmission` 文件夹
+* 打开 `File Station`，找到 `mountDrive -> transmission` 文件夹
 * 将在这个目录下看到一些子文件夹，如下图：
 
 	![](images/DSM-LinkTrFolder.png)
