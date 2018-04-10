@@ -27,6 +27,8 @@
 * [Linux](Linux-Installation-CN)
 * [Windows](Windows-Installation-CN)
 * [在群晖中安装](Installation-For-DSM-CN)
+* [如何降级](How-to-revert-to-a-lower-version-CN)
+* [如何恢复成原版UI](How-to-revert-to-the-original-UI-CN)
 
 ## 如何使用
 * [如何添加种子](How-to-add-torrent-CN)

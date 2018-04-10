@@ -5,7 +5,7 @@
 Transmission Web Control is a custom web UI. The project began in [Google Code](https://code.google.com/p/transmission-control/). Welcome to give me any feedback or submit a Pull Request.
 
 * How to install & update
-	* [Liunx](https://github.com/ronggang/transmission-web-control/wiki/Linux-Installation)
+	* [Linux](https://github.com/ronggang/transmission-web-control/wiki/Linux-Installation)
 	* [Windows](https://github.com/ronggang/transmission-web-control/wiki/Windows-Installation)
 
 * How to use
