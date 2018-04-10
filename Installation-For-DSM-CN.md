@@ -14,13 +14,16 @@
 
 ## 我应该如何安装 `Transmission Web Control` ？
 * 如果你通过第三方途径安装了 `Transmission` ，想要使用新的界面，那么请参考以下安装方式：
-	* 确认系统的SSH功能已开启：
+	* 通过SSH终端安装
+		* 确认系统的SSH功能已开启：
 
-		![SSH](images/DSM-SSH.png)
+			![SSH](images/DSM-SSH.png)
 
-	* [通过SSH安装](Linux-Installation-CN)
+		* [通过SSH安装](Linux-Installation-CN)
+
 	* [通过Windows图形界面安装](Windows-Installation-CN)
 	* [通过群晖的“任务计划”挂载目录，实现手动更新](Installation-For-DSM-Use-LinkFolder-CN)
+	* [通过群晖的“任务计划”自动安装及定期自动更新](Installation-For-DSM-Use-Task)
 
 * 如果你觉得 `Download Station` 本身界面不能满足需求，需要 `Transmission Web Control` 来管理BT种子，那么请参考：
 	* [关于 Synology Download Station](About-Synology-Download-Station)
