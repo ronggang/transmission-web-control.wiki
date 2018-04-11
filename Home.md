@@ -21,7 +21,7 @@ Transmission Web Control is a custom web UI. The project began in [Google Code](
 * Set files priority
 * Change the torrent download directory
 * Trackers list
-* Multi-language support. Supported-languages: [Click Me](Supported-languages).
+* Multi-language support. Supported-languages: [Click Me](Supported-languages#currently-supported-languages).
 * Add support for `Synology NAS Download Station`; By - @hitechbeijing
 
 ## [Screenshots](Screenshots)
