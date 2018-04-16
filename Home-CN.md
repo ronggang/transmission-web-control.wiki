@@ -6,7 +6,7 @@
 * [功能列表](#功能列表)
 * [支持的浏览器](#支持的浏览器)
 * [安装与更新](#安装与更新)
-* [如何使用（待更新）](#如何使用（待更新）)
+* [如何使用](#如何使用)
 * [附加内容](#附加内容)
 * [帮助本项目](#帮助本项目)
 * [交流方式](#交流方式)
@@ -61,7 +61,8 @@
 * [如何降级](How-to-revert-to-a-lower-version-CN)
 * [如何恢复成原版UI](How-to-revert-to-the-original-UI-CN)
 
-## 如何使用（待更新）
+## 如何使用
+* [常见问题](QA-CN)
 
 ## 附加内容
 * [关于 Synology Download Station](About-Synology-Download-Station)
