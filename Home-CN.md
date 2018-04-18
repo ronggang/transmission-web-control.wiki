@@ -54,6 +54,7 @@
 	* 按 Trackers 分组浏览；
 	* 按数据目录对种子进行分类；
 	* 支持群晖 `Download Station`；By - @hitechbeijing
+	* 支持用户自定义标签；[如何使用？](How-to-use-the-user-labels-feature-CN)
 ## 安装与更新
 * [Linux](Linux-Installation-CN)
 * [Windows](Windows-Installation-CN)
