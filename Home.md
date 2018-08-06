@@ -24,6 +24,11 @@ Transmission Web Control is a custom web UI. The project began in [Google Code](
 * Multi-language support. Supported-languages: [Click Me](Supported-languages#currently-supported-languages).
 * Add support for `Synology NAS Download Station`; By - @hitechbeijing
 
+## Special feature
+* Support data folder display in the navigation bar.
+* Support "user label" feature, you can use it to classify torrent.
+* Automatically matches data directory. [What's this?](https://github.com/ronggang/transmission-web-control/issues/220#issuecomment-382931740)
+
 ## [Screenshots](Screenshots)
 ## [Change Log](https://github.com/ronggang/transmission-web-control/blob/master/CHANGELOG.md)
 
