@@ -71,7 +71,7 @@
 * [Transmission Web Interface 工作目录](Transmission-Web-Interface-Folder)
 
 ## 帮助本项目
-* 如果您会除了中文外的其他语言，欢迎参与语言包翻译并提交您的语言包，中文语言包内容可参考：[中文语言包](https://github.com/ronggang/transmission-web-control/blob/master/src/tr-web-control/lang/zh-CN.js)；
+* 如果您会除了中文外的其他语言，欢迎参与语言包翻译并提交您的语言包，中文语言包内容可参考：[中文语言包](https://github.com/ronggang/transmission-web-control/blob/master/src/tr-web-control/i18n/zh_CN.json)；或者登录 https://www.transifex.com/ronggang/transmission-web-control 来参与翻译。
 * 同时在 [Issues](https://github.com/ronggang/transmission-web-control/issues) 下有很多外国友人提的问题，因本人外语水平有限，如果您有时间及能力，请帮忙回复或翻译；
 * 如果您有好的使用心得或教程，欢迎提交新的 Wiki 或 Issues。
 
