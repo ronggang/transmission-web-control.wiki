@@ -28,6 +28,10 @@ wget -N https://github.com/ronggang/transmission-web-control/raw/master/release/
 ```
 bash install-tr-control-cn.sh
 ```
+* 如果出现 `Permission denied` 之类的提示，表示没有权限，可尝试添加执行权限：
+```
+chmod +x install-tr-control-cn.sh
+```
 * 如果命令成功执行，将出现以下界面：
 
 	![install-tr-control-cn](images/install-tr-control-cn.png)
