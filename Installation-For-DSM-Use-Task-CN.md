@@ -25,15 +25,20 @@
 
 * 计划时间可根据自己需要来设置，如想保持最新的版本，可以设置定期执行；
 * 在 `“任务设置”` 的 `“运行命令”` -> `“用户定义的脚本”` 中输入：
-```
-/volume1/MyFolder/install-tr-control-cn.sh auto
-```
+	```
+	/volume1/MyFolder/install-tr-control-cn.sh auto
+	```
 * 如图：
 
 	![](images/DSM-AutoUpdate-step-2.png)
 
 * 脚本最后一定要加入 `auto` ，要不然脚本不会自动下载；
 * 注：`auto` 前有一个空格；
+* 如果需要查看是否执行成功，可以再记录一个日志文件，将上面的脚本改为：
+	```
+	/volume1/MyFolder/install-tr-control-cn.sh auto >> /volume1/MyFolder/install-tr-control-cn-log.txt 2>&1
+	```
+* 其中 `install-tr-control-cn-log.txt` 为日志文件，每次执行的步骤和结果均会记录
 
 ## 第四步 执行任务
 * 任务创建好后就可以执行了，可以手工运行，选中该任务，点击 “运行”；
