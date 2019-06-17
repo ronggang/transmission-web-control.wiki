@@ -6,7 +6,10 @@
 	* https://github.com/ronggang/transmission-web-control/raw/master/release/install-tr-control-cn.sh
 	* 注：安装脚本的版本需要 1.2.0 及以上；
 
-* 通过 `File Station` 将安装脚本上传到群晖NAS一个指定目录中，如 `/volume1/MyFolder/install-tr-control-cn.sh`；
+* 通过 `File Station` 将安装脚本上传到群晖NAS一个 **已存在的** 目录中，如 `/volume1/MyFolder/install-tr-control-cn.sh`；
+* **注意：请将 `/volume1/MyFolder/` 改为你自己NAS上的实际目录！！！**
+* **注意：请将 `/volume1/MyFolder/` 改为你自己NAS上的实际目录！！！**
+* **注意：请将 `/volume1/MyFolder/` 改为你自己NAS上的实际目录！！！**
 
 ## 第二步 设置脚本文件的执行权限
 * 默认下载的脚本没有执行权限，通过任务计划无法执行，所以需要设置权限；
