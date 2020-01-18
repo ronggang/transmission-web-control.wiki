@@ -35,6 +35,7 @@ Transmission Web Control is a custom web UI. The project began in [Google Code](
 ## How to install & update
 * [Linux](https://github.com/ronggang/transmission-web-control/wiki/Linux-Installation)
 * [Windows](https://github.com/ronggang/transmission-web-control/wiki/Windows-Installation)
+* [Synology](https://github.com/ronggang/transmission-web-control/wiki/Installation-For-DSM)
 
 ## How to use
 
