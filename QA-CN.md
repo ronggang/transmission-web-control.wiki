@@ -54,4 +54,4 @@
 	install-tr-control-cn.sh: line 1: syntax error near unexpected token `newline'
 	install-tr-control-cn.sh: line 1: `<!DOCTYPE html>'
 	```
-	如果出现类似以上内容，说明下载过来的脚本文件有问题，不是 `sh` 文件，还是 `html` 文件；通常这种情况是无法正常连接到 `github` 导致，可尝试重新下载，或手工下载；
+	如果出现类似以上内容，说明下载过来的脚本文件有问题，不是 `sh` 文件，而是 `html` 文件；通常这种情况是无法正常连接到 `github` 导致，可尝试重新下载，或手工下载；
