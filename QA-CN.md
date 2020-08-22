@@ -47,3 +47,11 @@
 		* 理论上是越大越好，但实际上要复杂的多，他还得过问大哥 `CPU` ；
 
 * 所以，前面说了，没有标准答案，用户可以自己尝试找到一个适合自己系统当前配置的值，就像听音乐，自己觉得好听才是好音乐，别人推荐什么的，仅供参考。
+
+## 为什么运行安装脚本出错？
+- 常见错误：
+	```
+	install-tr-control-cn.sh: line 1: syntax error near unexpected token `newline'
+	install-tr-control-cn.sh: line 1: `<!DOCTYPE html>'
+	```
+	如果出现类似以上内容，说明下载过来的脚本文件有问题，不是 `sh` 文件，还是 `html` 文件；通常这种情况是无法正常连接到 `github` 导致，可尝试重新下载，或手工下载；
