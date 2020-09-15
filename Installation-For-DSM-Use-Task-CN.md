@@ -13,6 +13,10 @@
 	```
 	curl -s https://raw.githubusercontent.com/ronggang/transmission-web-control/master/release/install-tr-control-cn.sh | bash -s auto
 	```
+	国内用户可使用 `gitee` 镜像地址：
+	```
+	curl -s https://gitee.com/culturist/transmission-web-control/raw/master/release/install-tr-control-gitee.sh | bash -s auto
+	```
 * 如图：
 
 	![](images/DSM-AutoUpdate-AddTask.png)
@@ -25,6 +29,11 @@
 	```
 
 	（此处 `/volume1/MyFolder/` 是你想要存储日志文件的目录，需要确实存在。其中 `install-tr-control-cn-log.txt` 为日志文件，每次执行的步骤和结果均会记录）
+
+	- `gitee` 镜像地址：
+	```
+	curl -s https://gitee.com/culturist/transmission-web-control/raw/master/release/install-tr-control-gitee.sh | bash -s auto >> /volume1/MyFolder/install-tr-control-cn-log.txt 2>&1
+	```
 
 ## 第二步 执行任务
 * 任务创建好后就可以执行了，可以手工运行，选中该任务，点击 “运行”；
