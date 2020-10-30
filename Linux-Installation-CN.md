@@ -13,6 +13,10 @@
 ```
 wget https://github.com/ronggang/transmission-web-control/raw/master/release/install-tr-control-cn.sh
 ```
+* 国内用户可使用 `gitee` 镜像地址（下同）：
+```
+wget https://gitee.com/culturist/transmission-web-control/raw/master/release/install-tr-control-gitee.sh
+```
 * 请留意执行结果，如果出现 `install-tr-control-cn.sh.1` 之类的提示，表示文件已存在，请使用  `rm install-tr-control-cn.sh*` 删除之前的脚本再重新执行上面的命令；
 * 如果提示 `https` 获取失败，请使用以下命令获取安装脚本：
 ```
